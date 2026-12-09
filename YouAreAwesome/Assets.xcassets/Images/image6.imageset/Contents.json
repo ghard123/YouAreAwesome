@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "C57559B2-04F4-40D1-8ED6-6EE6B3314F7A_1_201_a.heic",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
