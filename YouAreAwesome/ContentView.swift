@@ -39,7 +39,6 @@ struct ContentView: View {
                     .animation(.default, value: imageName)
                 Spacer()
                 Button("Show message") {
-                    
                     let messages = ["You are awesome", "You are great", "You are fantastic", "Fabulous? Thats you!"]
                     var messageNumber: Int
                     repeat {
