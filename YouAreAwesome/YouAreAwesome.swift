@@ -8,16 +8,34 @@
 import SwiftUI
 
 struct YouAreAwesome: View {
+    @State private var message = ""
+    
     var body: some View {
         VStack {
+            Spacer()
             Image(systemName: "swift")
                 .resizable()
                 .scaledToFit()
                 .foregroundStyle(.orange)
-            Text("You are awesome!")
+                .frame(width: 200, height: 200)
+            Text(message)
                 .font(.largeTitle)
-                .fontWeight(.heavy)
-                .foregroundStyle(.red)
+                .fontWeight(.ultraLight)
+                .foregroundStyle(.black)
+            Spacer()
+            HStack {
+                Button("Awesome") {
+                    message = "Greg is great!"
+                }
+                Button("Great") {
+                    message = "Lynda is great!"
+                }
+            }
+            .buttonStyle(.borderedProminent)
+            .font(.title2)
+            .foregroundStyle(.black)
+            .tint(.mint)
+            
         }
         .padding()
     }
